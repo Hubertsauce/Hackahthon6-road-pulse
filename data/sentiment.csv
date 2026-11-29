@@ -34231,3 +34231,8 @@ id,requested_at,fetched_at,category,council,text,label,score_neg,score_neu,score
 10430354,2026-11-29T08:15:56+00:00,2026-11-29T08:25:30+00:00,Pavement damage,Brent Council,267: Damage pavement,negative,0.616,0.3674,0.0166,-0.5995
 10430392,2026-11-29T08:34:40+00:00,2026-11-29T08:35:42+00:00,Pothole or other road damage,Brent Council,Pinned: Pothole,neutral,0.2858,0.6838,0.0304,-0.2553
 10430389,2026-11-29T08:33:59+00:00,2026-11-29T08:35:42+00:00,Pothole or other road damage,Brent Council,Pinnned: Pothole,neutral,0.1174,0.8304,0.0522,-0.0652
+10430421,2026-11-29T08:44:47+00:00,2026-11-29T08:45:56+00:00,Pothole or other road damage,Brent Council,219: Major dip,neutral,0.3163,0.6238,0.0599,-0.2564
+10430419,2026-11-29T08:44:02+00:00,2026-11-29T08:45:56+00:00,Pothole,Buckinghamshire Council,Pothole in middle of road: Pothole getting deeper in the middle of the road,negative,0.5359,0.4378,0.0263,-0.5096
+10430416,2026-11-29T08:43:38+00:00,2026-11-29T08:45:56+00:00,Pothole,Oxfordshire County Council,Pothole which will get very deep: Pot hole that needs looking at as this is a busy road,negative,0.5516,0.4129,0.0355,-0.5161
+10430405,2026-11-29T08:39:04+00:00,2026-11-29T08:45:56+00:00,Pavement damage,Brent Council,Bus Stop - door no 283: Damage Cannot board safely,negative,0.8732,0.1197,0.0071,-0.8661
+10430398,2026-11-29T08:37:10+00:00,2026-11-29T08:45:56+00:00,Pavement damage,Brent Council,William Hill: Damage,neutral,0.0532,0.8931,0.0537,0.0005
