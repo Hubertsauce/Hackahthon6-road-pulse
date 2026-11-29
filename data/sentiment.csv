@@ -34229,3 +34229,5 @@ id,requested_at,fetched_at,category,council,text,label,score_neg,score_neu,score
 10430315,2026-11-29T08:23:39+00:00,2026-11-29T08:25:30+00:00,Pothole,Peterborough City Council,Hole: Large pothole on the pavement,neutral,0.4494,0.5244,0.0262,-0.4231
 10430360,2026-11-29T08:20:16+00:00,2026-11-29T08:25:30+00:00,Pothole on road/cycleway,Lincolnshire County Council,Edge of road leading into Chapel Park: Pothole about 450mm long and 200mm wide 100mm deep right on the edge of the road where the lane leads into Chapel Park from the mini roundabout.,neutral,0.0289,0.9412,0.0299,0.0009
 10430354,2026-11-29T08:15:56+00:00,2026-11-29T08:25:30+00:00,Pavement damage,Brent Council,267: Damage pavement,negative,0.616,0.3674,0.0166,-0.5995
+10430392,2026-11-29T08:34:40+00:00,2026-11-29T08:35:42+00:00,Pothole or other road damage,Brent Council,Pinned: Pothole,neutral,0.2858,0.6838,0.0304,-0.2553
+10430389,2026-11-29T08:33:59+00:00,2026-11-29T08:35:42+00:00,Pothole or other road damage,Brent Council,Pinnned: Pothole,neutral,0.1174,0.8304,0.0522,-0.0652
