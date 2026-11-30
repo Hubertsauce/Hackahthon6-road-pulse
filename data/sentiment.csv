@@ -34707,3 +34707,4 @@ id,requested_at,fetched_at,category,council,text,label,score_neg,score_neu,score
 10433080,2026-11-30T06:18:20+00:00,2026-11-30T06:25:20+00:00,Potholes,Renfrewshire Council,"Pot holes needing repairing please: Several pot holes down this route require repairing please, thanks",neutral,0.3435,0.5766,0.0799,-0.2636
 10433078,2026-11-30T06:18:09+00:00,2026-11-30T06:25:20+00:00,Pothole,Hampshire County Council,Pot hole: Previous repair has failed,negative,0.8245,0.1653,0.0102,-0.8142
 10433077,2026-11-30T06:17:42+00:00,2026-11-30T06:25:20+00:00,Potholes,Staffordshire County Council,Road surface: Great deal of pot holes and road surface is poor for a main road,negative,0.8515,0.1341,0.0145,-0.837
+10433100,2026-11-30T06:35:40+00:00,2026-11-30T06:45:37+00:00,Carriageway pothole,Shropshire Council,Potholes in centre of road: Several potholes which are getting bigger and difficult to avoid from both directions.,negative,0.7616,0.2226,0.0158,-0.7458
