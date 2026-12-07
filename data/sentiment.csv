@@ -41601,3 +41601,5 @@ id,requested_at,fetched_at,category,council,text,label,score_neg,score_neu,score
 10468319,2026-12-07T21:05:47+00:00,2026-12-07T21:11:34+00:00,Pothole,Oxfordshire County Council,Failed road surface: Failed road surface,negative,0.8322,0.1543,0.0135,-0.8187
 10468315,2026-12-07T21:04:55+00:00,2026-12-07T21:11:34+00:00,Pothole,Oxfordshire County Council,Failed road surface: Failed road surface,negative,0.8322,0.1543,0.0135,-0.8187
 10468311,2026-12-07T21:03:34+00:00,2026-12-07T21:11:34+00:00,Pothole,Oxfordshire County Council,Failed road surface: Failed road surface,negative,0.8322,0.1543,0.0135,-0.8187
+10468342,2026-12-07T21:21:12+00:00,2026-12-07T21:21:47+00:00,Pothole,Aberdeenshire Council,Edge of speed bump: This pothole has been widening for months and now is too large to avoid and may cause damage to cars,negative,0.8889,0.1018,0.0093,-0.8796
+10468331,2026-12-07T21:13:19+00:00,2026-12-07T21:21:47+00:00,Uneven surface (Pavements),Bristol City Council,Dead wet leaves on the pavement: Very slippery and wet,negative,0.7913,0.1938,0.0149,-0.7763
