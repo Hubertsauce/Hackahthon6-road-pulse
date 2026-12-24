@@ -55476,3 +55476,6 @@ id,requested_at,fetched_at,category,council,text,label,score_neg,score_neu,score
 10537207,2026-12-24T20:42:13+00:00,2026-12-24T20:48:44+00:00,Potholes,Glasgow City Council,Massive hole in the road: Unavoidable hole in the road. Will damage cars.,negative,0.8987,0.0915,0.0099,-0.8888
 10537204,2026-12-24T20:41:00+00:00,2026-12-24T20:48:44+00:00,Potholes / Highway Condition,West Northamptonshire Council,Pothole: More,neutral,0.222,0.7001,0.0779,-0.1441
 10537203,2026-12-24T20:39:10+00:00,2026-12-24T20:48:44+00:00,Potholes / Highway Condition,West Northamptonshire Council,Pothole: Another one,negative,0.6389,0.3243,0.0368,-0.6021
+10537232,2026-12-24T20:58:32+00:00,2026-12-24T20:58:56+00:00,Other issue with the road surface,Gloucestershire County Council,Sinking patch in centre of road.: Approx outside 29 severn road gl11 6ng,negative,0.5113,0.4748,0.014,-0.4973
+10537230,2026-12-24T20:57:48+00:00,2026-12-24T20:58:56+00:00,Potholes / Highway Condition,West Northamptonshire Council,Pothole: Pothole at side of road,negative,0.5103,0.4688,0.0209,-0.4893
+10537222,2026-12-24T20:50:32+00:00,2026-12-24T20:58:56+00:00,Potholes / Highway Condition,West Northamptonshire Council,3 potholes in a row: 3 in a line,negative,0.7514,0.235,0.0136,-0.7378
