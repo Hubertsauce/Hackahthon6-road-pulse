@@ -55427,3 +55427,4 @@ id,requested_at,fetched_at,category,council,text,label,score_neg,score_neu,score
 10537083,2026-12-24T19:01:58+00:00,2026-12-24T19:05:26+00:00,Potholes,Dudley Borough Council,"Near 4 Burfield Rd, Halesowen B63 2BX: A series of potholes along side of road",negative,0.6341,0.3525,0.0133,-0.6208
 10537082,2026-12-24T18:59:30+00:00,2026-12-24T19:05:26+00:00,Pothole (minor),TfL,Pot hile: Outside no 195 New Cross Road Pot hole in road way requires repairs,negative,0.6992,0.2882,0.0126,-0.6866
 10537078,2026-12-24T18:56:29+00:00,2026-12-24T19:05:26+00:00,Pothole (minor),TfL,Pot hole: Old Kent Road by bus stop Er.. please repair pot hole,negative,0.7153,0.2713,0.0135,-0.7018
+10537094,2026-12-24T19:07:42+00:00,2026-12-24T19:16:49+00:00,Pothole,Aberdeenshire Council,3 large potholes in a line: I noticed these potholes had worsened recently. It's likely the potholes are inadequate repaires by a utility company.,negative,0.8859,0.1072,0.0069,-0.879
